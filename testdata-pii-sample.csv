@@ -1,0 +1,26 @@
+id,name,email,phone,ssn,credit_card,ip_address,aws_key,api_key,notes
+1,Jane Smith,jane.smith@acme-corp.com,(555) 123-4567,234-56-7890,4532-1234-5678-9012,203.0.113.45,AKIAIOSFODNN7EXAMPLE,api_key=sk_fake_AaBbCcDdEeFfGgHhIiJjKkLlMm,Primary contact
+2,Robert Chen,robert.chen@startup.io,555.987.6543,345-67-8901,4539 1234 5678 9013,198.51.100.22,AKIAI44QH8DHBEXAMPLE,secret_key="FAKEbase64EXAMPLEkey1234567890AB",Dev team lead
+3,Maria Garcia,maria.garcia@enterprise.net,+1-555-234-5678,456-78-9012,5425233430109903,192.0.2.100,,auth_token=xoxb-FAKE-0000000000-abcdefghijklmnop,Room 401
+4,David Kim,david.kim@global.co.uk,555 789 0123,567-89-0123,4916-7890-1234-5678,203.0.113.99,,password=P@ssw0rdSecure2024!,VIP client
+5,Sarah Johnson,sarah.j@consulting.org,(555) 345-6789,678-90-1234,4556-7890-1234-5678,198.51.100.77,,Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9,Partner referral
+6,Michael Brown,m.brown@techlabs.co,555.456.7890,789-01-2345,4024-0071-0000-0007,44.192.100.50,AKIAEXAMPLEKEY12345,apikey=AIzaSyB1234567890abcdefghijk,Conference speaker
+7,Emily Davis,emily.davis@healthcare.gov,+1 555 567 8901,890-12-3456,6011-0000-0000-0004,203.0.113.123,,api_key=ghp_1234567890abcdefghijklmnopqrstuvwxyz,Medical records
+8,James Wilson,james.wilson@finance.com,555-678-9012,901-23-4567,3012-3456-7890-1234,198.51.100.200,,secret_key=sk-1234567890abcdef1234567890abcdef,Investment advisor
+9,Olivia Martinez,olivia@retail-shop.com,(555) 789-0123,012-34-5678,3782-822463-10005,192.0.2.250,,password=SuperSecret99!,Loyalty program
+10,William Taylor,w.taylor@legal-firm.biz,555.890.1234,123-45-6780,5500-0000-0000-0004,44.192.100.99,AKIAIOSFODNN8EXAMPLE,auth_token=Bearer sk-abcdefghijklmnopqrstuvwxyz123456,Court filing
+11,Sophia Anderson,sophia.a@design.studio,+1-555-901-2345,234-56-7801,4111-1111-1111-1111,203.0.113.200,,api_key=sk_fake_AaBbCcDdEeFfGgHhIiJjKkLlMm,Sprint review
+12,Benjamin Thomas,ben@research-lab.edu,555 012 3456,345-67-8012,3700-0000-0000-002,198.51.100.88,,secret_key="MIIEvgIBADANBgkqhkiG9w0BAQEFAASC",Lab access
+13,Isabella White,isabella.white@travel.agency,555.123.4568,456-78-0123,5555-5555-5555-4444,192.0.2.50,,password=Tr@vel2024Secure,Flight booking
+14,Lucas Harris,lucas.h@media.co,+1 555 234 5679,567-89-0234,6011-1111-1111-1117,44.192.100.123,,Bearer sk-1234567890abcdefghijklmnop,Content creator
+15,Ava Clark,ava.clark@logistics.io,(555) 345-6790,678-90-1345,6500-0000-0000-0002,203.0.113.88,AKIAI44QH8DHBEXAMPLE2,apikey=sk-1234567890abcdef1234567890abcdef,Shipping manifest
+16,Ethan Lewis,ethan.lewis@automotive.com,555.456.7901,789-01-2456,5105-1051-0510-0510,198.51.100.150,,api_key=gho_1234567890abcdefghijklmnopqrstuvwxyz,Warranty claim
+17,Mia Robinson,mia.r@education.org,+1-555-567-9012,890-12-3567,4012-8888-8888-1881,192.0.2.199,,secret_key=sk_fake_1234567890abcdefghijklmnop,Tuition payment
+18,Alexander Walker,a.walker@construction.net,555 678 0123,901-23-4678,3056-9309-0259-04,203.0.113.55,,password=Build$ecure2024,Project bid
+19,Charlotte Hall,charlotte@hospitality.biz,555.789.1235,012-34-5789,6011-0000-0000-0004,44.192.100.77,,auth_token=xoxp-1234567890-1234567890-1234567890ab,Hotel reservation
+20,Henry Young,henry.young@insurance.co.uk,(555) 890-2346,123-45-6890,5424-0000-0000-0015,198.51.100.33,AKIAEXAMPLEKEY67890,api_key=sk-1234567890abcdefghijklmnopqrstuvwxyz1234,Policy renewal
+21,Amelia King,amelia.king@realestate.com,+1 555 901 3457,234-56-7901,3742-4543-5403-001,192.0.2.77,,Bearer sk-abcdef1234567890ghijklmnopqrstuvwxyz,Mortgage docs
+22,Sebastian Wright,seb.wright@manufacturing.io,555.012.4568,345-67-8123,3789-4983-XXX-0007,203.0.113.150,,secret_key=sk_test_1234567890abcdefghijklmnopqrstuvwxyz,Supply chain
+23,Evelyn Lopez,evelyn.lopez@energy.gov,555 123 5679,456-78-0234,6011-0000-0000-0004,198.51.100.199,,password=Energy!Secure99,Customer support
+24,Jackson Hill,jackson.hill@telecom.net,(555) 234-6780,567-89-0345,4111-1111-1111-1111,44.192.100.199,,apikey=AIzaSyC1234567890abcdefghijklmnop,Billing inquiry
+25,Sofia Scott,sofia.scott@pharma.com,+1-555-345-7891,678-90-1456,5500-0000-0000-0004,192.0.2.123,,api_key=sk-1234567890abcdef1234567890abcdef12,Clinical trial

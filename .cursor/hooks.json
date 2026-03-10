@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [
+      {
+        "command": "env PII_MASKER_ASK_ON_PII=1 PII_MASKER_SCRAMBLED=1 node hooks/mask-pii-prompt.js",
+        "timeout": 10
+      }
+    ],
+    "beforeReadFile": [
+      {
+        "command": "node hooks/mask-pii-read-file.js",
+        "timeout": 10
+      }
+    ]
+  }
+}

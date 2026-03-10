@@ -1,0 +1,9 @@
+.git*
+.vscode/**
+node_modules/**
+*.map
+PUBLISHING.md
+DESIGN.md
+**/*.md
+!README.md
+!CHANGELOG.md

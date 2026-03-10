@@ -1,0 +1,5 @@
+node_modules/
+.cursor/pii-mapping.json
+.cursor/pii-masker-debug.jsonl
+*.pii-masked.*
+*.vsix

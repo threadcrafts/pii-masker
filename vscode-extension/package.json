@@ -1,0 +1,40 @@
+{
+  "name": "pii-masker",
+  "displayName": "PII Masker",
+  "description": "Automatically mask PII when you paste. Keeps emails, phones, SSNs, and other sensitive data out of AI chat.",
+  "version": "1.0.0",
+  "publisher": "pii-masker",
+  "engines": {
+    "vscode": "^1.79.0"
+  },
+  "categories": [
+    "Other",
+    "Machine Learning"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "piiMasker.maskSelection",
+        "title": "Mask PII in selection"
+      },
+      {
+        "command": "piiMasker.maskClipboard",
+        "title": "Mask PII in clipboard (paste masked)"
+      }
+    ],
+    "configuration": {
+      "title": "PII Masker",
+      "properties": {
+        "piiMasker.maskOnPaste": {
+          "type": "boolean",
+          "default": true,
+          "description": "When you paste text, automatically replace PII (emails, phones, SSNs, etc.) with placeholders. Turn off to paste unchanged."
+        }
+      }
+    }
+  }
+}
